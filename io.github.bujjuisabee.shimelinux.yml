@@ -49,7 +49,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/BujjuIsABee/shimelinux
-        tag: v1.5.0-flathub
-        commit: aaf6cbc6679b876f27e575afa250cc799bac96f5
+        tag: v1.5.1
+        commit: 4bd0150fec477c6d8c748616d3c94ca53b8effa5
       - gradle-sources.json
       - cargo-sources.json
